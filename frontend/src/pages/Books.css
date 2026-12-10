@@ -1,0 +1,329 @@
+.books-page {
+    padding: 30px;
+    min-width: 0;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    transition: background-color 0.25s ease;
+}
+
+/* Header */
+
+.books-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.books-header h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    color: var(--text-primary);
+    margin: 0 0 8px;
+}
+
+.books-header p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Add Book Button */
+
+.add-book-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.add-book-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.add-book-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Statistics Cards */
+
+.books-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.books-stat-card {
+    background-color: var(--bg-card);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: var(--card-shadow);
+    transition: background-color 0.25s ease;
+}
+
+.books-stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.books-stat-header span {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.books-stat-header svg {
+    flex-shrink: 0;
+}
+
+.books-stat-card h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.books-total-icon {
+    color: var(--accent-color);
+}
+
+.books-active-icon {
+    color: var(--success-color);
+}
+
+.books-inactive-icon {
+    color: #b45309;
+}
+
+[data-theme="dark"] .books-inactive-icon {
+    color: #fbbf24;
+}
+
+/* Toolbar */
+
+.books-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Search Bar */
+
+.book-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 16px;
+    width: 400px;
+    max-width: 100%;
+    color: var(--text-secondary);
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background-color 0.25s ease;
+}
+
+.book-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    min-width: 0;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.book-search input::placeholder {
+    color: var(--text-muted);
+}
+
+.book-search:focus-within {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.book-search svg {
+    flex-shrink: 0;
+}
+
+/* Category Filter */
+
+.category-filter {
+    background-color: var(--bg-card);
+    color: var(--text-navigation);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 180px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.category-filter:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.category-filter option {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+/* Status Filters */
+
+.books-status-tabs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.books-tab {
+    padding: 10px 22px;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    background-color: var(--bg-card);
+    color: var(--text-secondary);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.books-tab:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.books-tab.active {
+    background-color: var(--accent-soft);
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+/* Notification Messages */
+
+.books-message {
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.books-success {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.books-error {
+    background-color: var(--danger-bg);
+    color: var(--danger-color);
+    border: 1px solid var(--danger-color);
+}
+
+/* Loading and Error States */
+
+.books-loading {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-secondary);
+}
+
+.books-load-error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 35px 20px;
+    text-align: center;
+    color: var(--danger-color);
+}
+
+/* Keyboard Accessibility */
+
+.books-tab:focus-visible,
+.add-book-btn:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1000px) {
+
+    .books-stats {
+        gap: 12px;
+    }
+
+    .books-stat-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .books-page {
+        padding: 18px;
+    }
+
+    .books-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .books-header h1 {
+        font-size: 26px;
+    }
+
+    .books-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .books-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .book-search {
+        width: 100%;
+    }
+
+    .category-filter {
+        width: 100%;
+    }
+}

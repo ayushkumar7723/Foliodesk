@@ -1,0 +1,861 @@
+.members-page {
+    --member-warning-bg: #fef3c7;
+    --member-warning-color: #b45309;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 30px;
+    box-sizing: border-box;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease;
+}
+
+/* Page Header */
+
+.members-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.members-header h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    margin: 0 0 8px;
+    color: var(--text-primary);
+}
+
+.members-header p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text-secondary);
+}
+
+/* Add Member Button */
+
+.add-member-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+.add-member-btn:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+/* Summary Cards */
+
+.member-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.member-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+    min-width: 0;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease,
+                background-color 0.25s ease,
+                box-shadow 0.2s ease;
+}
+
+.member-stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.member-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 14px;
+}
+
+/* Statistics Icons */
+
+.total-member-icon {
+    background: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+.active-member-icon {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.inactive-member-icon {
+    background: var(--member-warning-bg);
+    color: var(--member-warning-color);
+}
+
+.member-stat-card p {
+    margin: 0 0 5px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.member-stat-card h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* Success and Error Messages */
+
+.member-success-message,
+.member-action-error {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 18px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.member-success-message {
+    background: var(--success-bg);
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+.member-action-error {
+    background: var(--danger-bg);
+    color: var(--danger-color);
+    border: 1px solid var(--danger-color);
+}
+
+.member-success-message span,
+.member-action-error span {
+    flex: 1;
+}
+
+.member-success-message button,
+.member-action-error button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+/* Search and Filter Toolbar */
+
+.members-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+/* Search Bar */
+
+.member-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 400px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 13px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    transition: border-color 0.2s ease,
+                background-color 0.25s ease,
+                box-shadow 0.2s ease;
+}
+
+.member-search:focus-within {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.member-search svg {
+    flex-shrink: 0;
+}
+
+.member-search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.member-search input::placeholder {
+    color: var(--text-muted);
+}
+
+/* Status Filters */
+
+.member-status-filter {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.member-filter-btn {
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.member-filter-btn:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.member-filter-btn.selected {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Members Table Card */
+
+.members-table-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: var(--card-shadow);
+    transition: background-color 0.25s ease;
+}
+
+.members-table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.members-table-header h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.members-table-header span {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.members-table-wrapper {
+    overflow-x: auto;
+}
+
+/* Members Table */
+
+.members-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.members-table thead {
+    background: var(--bg-table-header);
+}
+
+.members-table th {
+    padding: 17px 14px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+
+.members-table td {
+    padding: 20px 14px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-navigation);
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.members-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.members-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.members-table tbody tr:hover {
+    background: var(--bg-hover);
+}
+
+/* Member Name and Avatar */
+
+.member-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.member-name-cell strong {
+    font-weight: 650;
+    color: var(--text-primary);
+}
+
+.member-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+/* Status Badges */
+
+.member-active-badge,
+.member-inactive-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.member-active-badge {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.member-inactive-badge {
+    background: var(--member-warning-bg);
+    color: var(--member-warning-color);
+}
+
+.member-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* Action Buttons */
+
+.member-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.member-edit-btn,
+.member-deactivate-btn,
+.member-restore-btn,
+.member-delete-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Edit Button */
+
+.member-edit-btn {
+    background: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+.member-edit-btn:hover:not(:disabled) {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Deactivate Button */
+
+.member-deactivate-btn {
+    background: var(--member-warning-bg);
+    color: var(--member-warning-color);
+}
+
+.member-deactivate-btn:hover:not(:disabled) {
+    background: #b45309;
+    color: #ffffff;
+}
+
+/* Restore Button */
+
+.member-restore-btn {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+.member-restore-btn:hover:not(:disabled) {
+    background: #15803d;
+    color: #ffffff;
+}
+
+/* Delete Button */
+
+.member-delete-btn {
+    background: var(--danger-bg);
+    color: var(--danger-color);
+}
+
+.member-delete-btn:hover:not(:disabled) {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.member-actions button:hover:not(:disabled) {
+    transform: translateY(-2px);
+}
+
+/* Loading and Empty States */
+
+.member-state-message {
+    padding: 40px 15px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.member-error {
+    color: var(--danger-color);
+}
+
+.member-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.member-empty-state h3 {
+    margin: 16px 0 8px;
+    font-size: 19px;
+    color: var(--text-primary);
+}
+
+.member-empty-state p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+/* Modal Overlay */
+
+.member-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: var(--modal-overlay);
+    backdrop-filter: blur(3px);
+}
+
+/* Add and Edit Member Modal */
+
+.member-modal {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.member-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.member-modal-header h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* Close Modal Button */
+
+.member-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.member-close-btn:hover:not(:disabled) {
+    color: var(--danger-color);
+}
+
+/* Member Form */
+
+.member-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.member-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-navigation);
+}
+
+.member-form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    outline: none;
+    background: var(--bg-input);
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text-primary);
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.member-form-group input::placeholder {
+    color: var(--text-muted);
+}
+
+.member-form-group input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.member-form-group input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Form Error */
+
+.member-form-error {
+    padding: 12px;
+    margin-bottom: 18px;
+    background: var(--danger-bg);
+    color: var(--danger-color);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Modal Footer */
+
+.member-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.member-cancel-btn,
+.member-save-btn {
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Cancel Button */
+
+.member-cancel-btn {
+    background: var(--bg-primary);
+    color: var(--text-navigation);
+    border: 1px solid var(--border-color);
+}
+
+.member-cancel-btn:hover:not(:disabled) {
+    background: var(--bg-hover);
+}
+
+/* Save Button */
+
+.member-save-btn {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+}
+
+.member-save-btn:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+/* Common Button and Input Styling */
+
+.members-page button,
+.members-page input {
+    font-family: inherit;
+}
+
+.members-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Keyboard Accessibility */
+
+.members-page button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   Dark Mode Adjustments
+========================================= */
+
+[data-theme="dark"] .members-page {
+    --member-warning-bg: rgba(251, 191, 36, 0.12);
+    --member-warning-color: #fbbf24;
+}
+
+/* Statistics Cards */
+
+[data-theme="dark"] .member-stat-card {
+    border-color: var(--border-color);
+}
+
+/* Table Header */
+
+[data-theme="dark"] .members-table thead {
+    background: var(--bg-card);
+}
+
+/* Status Badges */
+
+[data-theme="dark"] .member-active-badge,
+[data-theme="dark"] .member-inactive-badge {
+    background: transparent;
+}
+
+/* Edit Button */
+
+[data-theme="dark"] .member-edit-btn {
+    background: transparent;
+    color: var(--accent-color);
+}
+
+[data-theme="dark"]
+.member-edit-btn:hover:not(:disabled) {
+    background: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+/* Deactivate Button */
+
+[data-theme="dark"] .member-deactivate-btn {
+    background: transparent;
+    color: var(--member-warning-color);
+}
+
+[data-theme="dark"]
+.member-deactivate-btn:hover:not(:disabled) {
+    background: var(--member-warning-bg);
+    color: var(--member-warning-color);
+}
+
+/* Restore Button */
+
+[data-theme="dark"] .member-restore-btn {
+    background: transparent;
+    color: var(--success-color);
+}
+
+[data-theme="dark"]
+.member-restore-btn:hover:not(:disabled) {
+    background: var(--success-bg);
+    color: var(--success-color);
+}
+
+/* Delete Button */
+
+[data-theme="dark"] .member-delete-btn {
+    background: transparent;
+    color: var(--danger-color);
+}
+
+[data-theme="dark"]
+.member-delete-btn:hover:not(:disabled) {
+    background: var(--danger-bg);
+    color: var(--danger-color);
+}
+
+/* Dark Mode Modal */
+
+[data-theme="dark"] .member-modal {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   Responsive Design
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .member-stats {
+        gap: 12px;
+    }
+
+    .member-stat-card {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .member-stat-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .member-stat-card h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .members-page {
+        padding: 18px;
+    }
+
+    .members-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .members-header h1 {
+        font-size: 26px;
+    }
+
+    .member-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .member-stat-card {
+        padding: 20px;
+    }
+
+    .members-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .member-search {
+        width: 100%;
+    }
+
+    .member-status-filter {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: space-between;
+    }
+
+    .member-filter-btn {
+        flex: 1;
+        padding: 10px 12px;
+    }
+
+    .members-table-card {
+        padding: 16px;
+    }
+
+    .members-table-header h2 {
+        font-size: 19px;
+    }
+
+    .member-modal {
+        padding: 20px;
+    }
+}

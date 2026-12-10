@@ -1,0 +1,309 @@
+.book-table-container {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+    margin-top: 25px;
+    overflow-x: auto;
+    transition: background-color 0.25s ease;
+}
+
+.book-table-container h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 25px;
+}
+
+/* Book Table */
+
+.book-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.book-table thead {
+    background-color: var(--bg-table-header);
+}
+
+.book-table th {
+    padding: 16px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.book-table td {
+    padding: 18px 14px;
+    font-size: 14px;
+    color: var(--text-navigation);
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.book-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.book-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.book-table tbody tr:hover {
+    background-color: var(--bg-hover);
+}
+
+/* Book Title and Author */
+
+.book-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.book-author {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+/* Availability and Book Status */
+
+.book-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.book-status.available,
+.book-status.active {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+}
+
+.book-status.out-of-stock {
+    background-color: var(--danger-bg);
+    color: var(--danger-color);
+}
+
+.book-status.inactive {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.book-status.unknown {
+    color: var(--text-secondary);
+    background-color: var(--bg-hover);
+}
+
+.book-unavailable {
+    color: var(--text-muted);
+    padding-left: 12px;
+}
+
+/* Action Buttons */
+
+.book-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.book-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Edit */
+
+.book-actions .edit-btn {
+    background-color: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+.book-actions .edit-btn:hover:not(:disabled) {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Archive */
+
+.book-actions .archive-btn {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.book-actions .archive-btn:hover:not(:disabled) {
+    background-color: #b45309;
+    color: white;
+}
+
+/* Restore */
+
+.book-actions .restore-btn {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+}
+
+.book-actions .restore-btn:hover:not(:disabled) {
+    background-color: #15803d;
+    color: white;
+}
+
+/* Delete */
+
+.book-actions .delete-btn {
+    background-color: var(--danger-bg);
+    color: var(--danger-color);
+}
+
+.book-actions .delete-btn:hover:not(:disabled) {
+    background-color: #dc2626;
+    color: white;
+}
+
+.book-actions button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.book-actions button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+/* Table Header */
+
+.book-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.book-table-header h2 {
+    margin: 0;
+}
+
+.book-count {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+/* Empty State */
+
+.empty-books {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    gap: 12px;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.empty-books h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.empty-books p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Dark Mode */
+
+[data-theme="dark"] .book-table thead {
+    background-color: var(--bg-card);
+}
+
+[data-theme="dark"] .book-status {
+    background-color: transparent;
+}
+
+[data-theme="dark"] .book-status.inactive {
+    color: #fbbf24;
+}
+
+[data-theme="dark"] .book-actions .edit-btn {
+    background-color: transparent;
+    color: var(--accent-color);
+}
+
+[data-theme="dark"] .book-actions .archive-btn {
+    background-color: transparent;
+    color: #fbbf24;
+}
+
+[data-theme="dark"] .book-actions .restore-btn {
+    background-color: transparent;
+    color: var(--success-color);
+}
+
+[data-theme="dark"] .book-actions .delete-btn {
+    background-color: transparent;
+    color: var(--danger-color);
+}
+
+[data-theme="dark"]
+.book-actions .edit-btn:hover:not(:disabled) {
+    background-color: var(--accent-soft);
+}
+
+[data-theme="dark"]
+.book-actions .archive-btn:hover:not(:disabled) {
+    background-color: rgba(251, 191, 36, 0.12);
+}
+
+[data-theme="dark"]
+.book-actions .restore-btn:hover:not(:disabled) {
+    background-color: var(--success-bg);
+}
+
+[data-theme="dark"]
+.book-actions .delete-btn:hover:not(:disabled) {
+    background-color: var(--danger-bg);
+}
+
+/* Responsive Layout */
+
+@media (max-width: 700px) {
+
+    .book-table-container {
+        padding: 16px;
+    }
+
+    .book-table-header h2 {
+        font-size: 18px;
+    }
+
+    .book-table th,
+    .book-table td {
+        padding: 14px 10px;
+    }
+}

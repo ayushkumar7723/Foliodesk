@@ -1,0 +1,72 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+### Environment Variables ###
+.env
+.env.*
+!.env.example
+
+### Sensitive Configuration ###
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+### Application Logs ###
+*.log
+logs/
+
+### Database Backups ###
+*.sql.bak
+*.sql.gz
+*.dump
+backups/
+
+### Operating System Files ###
+.DS_Store
+Thumbs.db
+
+### Private Keys and Keystores ###
+*.pem
+*.key
+*.p12
+*.jks
+
+### Compressed Archives ###
+*.zip
+*.rar
+*.7z

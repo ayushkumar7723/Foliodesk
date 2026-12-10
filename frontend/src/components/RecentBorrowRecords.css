@@ -1,0 +1,89 @@
+.recent-records {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: var(--card-shadow);
+    transition: background-color 0.25s ease;
+}
+
+.recent-records h2 {
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+}
+
+/* Table Container */
+
+.records-table-container {
+    overflow-x: auto;
+}
+
+.records-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Table Header */
+
+.records-table th {
+    background-color: var(--bg-table-header);
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 15px;
+}
+
+/* Table Rows */
+
+.records-table td {
+    padding: 15px;
+    font-size: 14px;
+    color: var(--text-navigation);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.records-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.records-table tbody tr:hover {
+    background-color: var(--bg-hover);
+}
+
+/* Status Badges */
+
+.record-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.record-status.borrowed {
+    background-color: var(--warning-bg);
+    color: var(--warning-color);
+}
+
+.record-status.returned {
+    background-color: var(--success-bg);
+    color: var(--success-color);
+}
+
+.record-status.overdue {
+    background-color: var(--danger-bg);
+    color: var(--danger-color);
+}
+
+/* Dark Mode Status Styling */
+
+[data-theme="dark"] .record-status {
+    background-color: transparent;
+}
+
+[data-theme="dark"] .records-table th {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+}

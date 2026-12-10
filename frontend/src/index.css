@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* Light Theme */
+
+:root {
+    color-scheme: light;
+
+    --bg-primary: #f1f5f9;
+    --bg-sidebar: #f1f5f9;
+    --bg-card: #ffffff;
+    --bg-input: #ffffff;
+    --bg-hover: #f8fafc;
+    --bg-table-header: #f8fafc;
+
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --text-muted: #94a3b8;
+    --text-navigation: #334155;
+
+    --border-color: #e2e8f0;
+
+    --accent-color: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-soft: #dbeafe;
+
+    --nav-background: #ffffff;
+    --nav-active-bg: #2563eb;
+    --nav-active-text: #ffffff;
+
+    --success-color: #15803d;
+    --success-bg: #dcfce7;
+
+    --warning-color: #b45309;
+    --warning-bg: #fef3c7;
+
+    --danger-color: #dc2626;
+    --danger-bg: #fee2e2;
+
+    --card-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    --modal-overlay: rgba(15, 23, 42, 0.5);
+}
+
+/* Dark Theme */
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #0f172a;
+    --bg-sidebar: #111827;
+    --bg-card: #1e293b;
+    --bg-input: #0f172a;
+    --bg-hover: #293548;
+    --bg-table-header: #172033;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #94a3b8;
+    --text-navigation: #cbd5e1;
+
+    --border-color: #334155;
+
+    --accent-color: #60a5fa;
+    --accent-hover: #3b82f6;
+    --accent-soft: #1e3a5f;
+
+    --nav-background: transparent;
+    --nav-active-bg: #1e3a5f;
+    --nav-active-text: #93c5fd;
+
+    --success-color: #4ade80;
+    --success-bg: #14532d;
+
+    --warning-color: #fbbf24;
+    --warning-bg: #422006;
+
+    --danger-color: #f87171;
+    --danger-bg: #450a0a;
+
+    --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    --modal-overlay: rgba(0, 0, 0, 0.65);
+}
+
+/* Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease,
+                color 0.25s ease;
+}
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}

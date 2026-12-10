@@ -1,0 +1,34 @@
+# Frontend dependencies and build files
+node_modules/
+dist/
+coverage/
+
+# Backend build files
+target/
+*.class
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
