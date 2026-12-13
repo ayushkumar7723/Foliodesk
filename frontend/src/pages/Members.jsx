@@ -51,7 +51,6 @@ function Members() {
     const [saving, setSaving] = useState(false);
     const [processing, setProcessing] = useState(false);
 
-    // Fetch all members from backend
 
     const fetchMembers = useCallback(async () => {
 
@@ -85,7 +84,6 @@ function Members() {
     }, [fetchMembers]);
 
 
-    // Member statistics
 
     const totalMembers = members.length;
 
@@ -98,7 +96,7 @@ function Members() {
     ).length;
 
 
-    // Search and filter members
+ 
 
     const filteredMembers = members.filter((member) => {
 
@@ -120,8 +118,6 @@ function Members() {
     });
 
 
-    // Extract backend error message
-
     const getErrorMessage = (err, fallback) => {
 
         const data = err.response?.data;
@@ -138,8 +134,6 @@ function Members() {
 
     };
 
-
-    // Format joining date
 
     const formatDate = (date) => {
 
@@ -160,8 +154,6 @@ function Members() {
     };
 
 
-    // Open Add Member form
-
     const handleAddMember = () => {
 
         setEditingMember(null);
@@ -179,8 +171,6 @@ function Members() {
 
     };
 
-
-    // Open Edit Member form
 
     const handleEditMember = (member) => {
 
@@ -200,8 +190,6 @@ function Members() {
     };
 
 
-    // Close form
-
     const handleCloseForm = () => {
 
         setShowForm(false);
@@ -217,8 +205,6 @@ function Members() {
     };
 
 
-    // Handle input changes
-
     const handleInputChange = (e) => {
 
         const { name, value } = e.target;
@@ -232,8 +218,6 @@ function Members() {
 
     };
 
-
-    // Create or update member
 
     const handleSaveMember = async (e) => {
 
@@ -336,8 +320,6 @@ function Members() {
     };
 
 
-    // Deactivate member
-
     const handleDeactivateMember = async (member) => {
 
         if (processing) return;
@@ -378,8 +360,6 @@ function Members() {
     };
 
 
-    // Restore member
-
     const handleRestoreMember = async (member) => {
 
         if (processing) return;
@@ -419,8 +399,6 @@ function Members() {
 
     };
 
-
-    // Permanently delete member
 
     const handleDeleteMember = async (member) => {
 
@@ -476,7 +454,7 @@ function Members() {
 
         <div className="members-page">
 
-            {/* Page Header */}
+            {}
 
             <div className="members-header">
 
@@ -506,7 +484,7 @@ function Members() {
             </div>
 
 
-            {/* Summary Cards */}
+        
 
             <div className="member-stats">
 
@@ -569,7 +547,7 @@ function Members() {
             </div>
 
 
-            {/* Success Message */}
+            
 
             {successMessage && (
 
@@ -590,8 +568,6 @@ function Members() {
             )}
 
 
-            {/* Backend Error Message */}
-
             {actionError && (
 
                 <div className="member-action-error" role="alert">
@@ -610,8 +586,6 @@ function Members() {
 
             )}
 
-
-            {/* Search and Status Filter */}
 
             <div className="members-toolbar">
 
@@ -658,8 +632,6 @@ function Members() {
 
             </div>
 
-
-            {/* Members Table */}
 
             <div className="members-table-card">
 
@@ -894,8 +866,6 @@ function Members() {
 
             </div>
 
-
-            {/* Add and Edit Member Modal */}
 
             {showForm && (
 

@@ -13,7 +13,7 @@
     transition: background-color 0.25s ease;
 }
 
-/* Page Header */
+
 
 .categories-header {
     display: flex;
@@ -38,7 +38,7 @@
     margin: 0;
 }
 
-/* Add Category Button */
+
 
 .add-category-btn {
     display: inline-flex;
@@ -62,7 +62,7 @@
     background: #1d4ed8;
 }
 
-/* Statistics Cards */
+
 
 .category-stats {
     display: grid;
@@ -129,7 +129,7 @@
     color: var(--text-primary);
 }
 
-/* Notifications */
+
 
 .category-notification {
     display: flex;
@@ -174,7 +174,7 @@
     padding: 4px;
 }
 
-/* Search and Filter Toolbar */
+
 
 .categories-toolbar {
     display: flex;
@@ -225,7 +225,7 @@
     color: var(--text-muted);
 }
 
-/* Status Filters */
+
 
 .category-filters {
     display: flex;
@@ -261,7 +261,7 @@
     color: #ffffff;
 }
 
-/* Categories Table Card */
+
 
 .categories-table-card {
     background: var(--bg-card);
@@ -297,7 +297,7 @@
     overflow-x: auto;
 }
 
-/* Categories Table */
+
 
 .categories-table {
     width: 100%;
@@ -339,7 +339,7 @@
     background: var(--bg-hover);
 }
 
-/* Category Name and Icon */
+
 
 .category-name-cell {
     display: flex;
@@ -364,7 +364,7 @@
     color: var(--accent-color);
 }
 
-/* Status Badges */
+
 
 .category-active-badge,
 .category-inactive-badge {
@@ -395,7 +395,7 @@
     border-radius: 50%;
 }
 
-/* Action Buttons */
+
 
 .category-actions {
     display: flex;
@@ -421,7 +421,7 @@
                 transform 0.2s ease;
 }
 
-/* Edit Button */
+
 
 .category-edit-btn {
     color: var(--accent-color);
@@ -433,7 +433,7 @@
     color: #ffffff;
 }
 
-/* Archive Button */
+
 
 .category-archive-btn {
     color: var(--category-warning-color);
@@ -445,7 +445,7 @@
     color: #ffffff;
 }
 
-/* Restore Button */
+
 
 .category-restore-btn {
     color: var(--success-color);
@@ -457,7 +457,7 @@
     color: #ffffff;
 }
 
-/* Delete Button */
+
 
 .category-delete-btn {
     color: var(--danger-color);
@@ -473,7 +473,7 @@
     transform: translateY(-2px);
 }
 
-/* Loading and Empty States */
+
 
 .category-state-message {
     text-align: center;
@@ -506,7 +506,7 @@
     font-size: 14px;
 }
 
-/* Modal Overlay */
+
 
 .category-modal-overlay {
     position: fixed;
@@ -520,7 +520,7 @@
     backdrop-filter: blur(3px);
 }
 
-/* Add and Edit Category Modal */
+
 
 .category-modal {
     width: 100%;
@@ -567,7 +567,7 @@
     color: var(--danger-color);
 }
 
-/* Form */
+
 
 .category-form-group {
     display: flex;
@@ -606,7 +606,7 @@
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
 
-/* Form Error */
+
 
 .category-form-error {
     padding: 12px;
@@ -617,7 +617,7 @@
     margin-bottom: 18px;
 }
 
-/* Modal Footer */
+
 
 .category-modal-footer {
     display: flex;
@@ -657,14 +657,14 @@
     background: #1d4ed8;
 }
 
-/* Disabled Buttons */
+
 
 .categories-page button:disabled {
     opacity: 0.6;
     cursor: not-allowed;
 }
 
-/* Keyboard Accessibility */
+
 
 .categories-page button:focus-visible {
     outline: 2px solid var(--accent-color);
@@ -681,26 +681,26 @@
     --category-warning-hover: rgba(251, 191, 36, 0.2);
 }
 
-/* Statistics Cards */
+
 
 [data-theme="dark"] .category-stat-card {
     border-color: var(--border-color);
 }
 
-/* Table Header */
+
 
 [data-theme="dark"] .categories-table thead {
     background: var(--bg-card);
 }
 
-/* Status Badges */
+
 
 [data-theme="dark"] .category-active-badge,
 [data-theme="dark"] .category-inactive-badge {
     background: transparent;
 }
 
-/* Edit Button */
+
 
 [data-theme="dark"] .category-edit-btn {
     background: transparent;
@@ -713,7 +713,7 @@
     color: var(--accent-color);
 }
 
-/* Archive Button */
+
 
 [data-theme="dark"] .category-archive-btn {
     background: transparent;
@@ -726,7 +726,7 @@
     color: var(--category-warning-color);
 }
 
-/* Restore Button */
+
 
 [data-theme="dark"] .category-restore-btn {
     background: transparent;
@@ -739,7 +739,7 @@
     color: var(--success-color);
 }
 
-/* Delete Button */
+
 
 [data-theme="dark"] .category-delete-btn {
     background: transparent;
@@ -752,7 +752,7 @@
     color: var(--danger-color);
 }
 
-/* Dark Mode Modal */
+
 
 [data-theme="dark"] .category-modal {
     border: 1px solid var(--border-color);

@@ -12,7 +12,7 @@
     transition: background-color 0.25s ease;
 }
 
-/* Page Header */
+
 
 .members-header {
     display: flex;
@@ -37,7 +37,7 @@
     color: var(--text-secondary);
 }
 
-/* Add Member Button */
+
 
 .add-member-btn {
     display: inline-flex;
@@ -61,7 +61,7 @@
     background: #1d4ed8;
 }
 
-/* Summary Cards */
+
 
 .member-stats {
     display: grid;
@@ -99,7 +99,7 @@
     border-radius: 14px;
 }
 
-/* Statistics Icons */
+
 
 .total-member-icon {
     background: var(--accent-soft);
@@ -130,7 +130,7 @@
     font-weight: 800;
 }
 
-/* Success and Error Messages */
+
 
 .member-success-message,
 .member-action-error {
@@ -176,7 +176,7 @@
     flex-shrink: 0;
 }
 
-/* Search and Filter Toolbar */
+
 
 .members-toolbar {
     display: flex;
@@ -186,7 +186,7 @@
     margin-bottom: 24px;
 }
 
-/* Search Bar */
+
 
 .member-search {
     display: flex;
@@ -229,7 +229,7 @@
     color: var(--text-muted);
 }
 
-/* Status Filters */
+
 
 .member-status-filter {
     display: flex;
@@ -265,7 +265,7 @@
     color: #ffffff;
 }
 
-/* Members Table Card */
+
 
 .members-table-card {
     background: var(--bg-card);
@@ -301,7 +301,7 @@
     overflow-x: auto;
 }
 
-/* Members Table */
+
 
 .members-table {
     width: 100%;
@@ -343,7 +343,7 @@
     background: var(--bg-hover);
 }
 
-/* Member Name and Avatar */
+
 
 .member-name-cell {
     display: flex;
@@ -368,7 +368,7 @@
     color: var(--accent-color);
 }
 
-/* Status Badges */
+
 
 .member-active-badge,
 .member-inactive-badge {
@@ -399,7 +399,7 @@
     background: currentColor;
 }
 
-/* Action Buttons */
+
 
 .member-actions {
     display: flex;
@@ -425,7 +425,7 @@
                 transform 0.2s ease;
 }
 
-/* Edit Button */
+
 
 .member-edit-btn {
     background: var(--accent-soft);
@@ -437,7 +437,7 @@
     color: #ffffff;
 }
 
-/* Deactivate Button */
+
 
 .member-deactivate-btn {
     background: var(--member-warning-bg);
@@ -449,7 +449,7 @@
     color: #ffffff;
 }
 
-/* Restore Button */
+
 
 .member-restore-btn {
     background: var(--success-bg);
@@ -461,7 +461,7 @@
     color: #ffffff;
 }
 
-/* Delete Button */
+
 
 .member-delete-btn {
     background: var(--danger-bg);
@@ -477,7 +477,7 @@
     transform: translateY(-2px);
 }
 
-/* Loading and Empty States */
+
 
 .member-state-message {
     padding: 40px 15px;
@@ -510,7 +510,7 @@
     color: var(--text-secondary);
 }
 
-/* Modal Overlay */
+
 
 .member-modal-overlay {
     position: fixed;
@@ -524,7 +524,7 @@
     backdrop-filter: blur(3px);
 }
 
-/* Add and Edit Member Modal */
+
 
 .member-modal {
     width: 100%;
@@ -555,7 +555,7 @@
     color: var(--text-primary);
 }
 
-/* Close Modal Button */
+
 
 .member-close-btn {
     display: flex;
@@ -573,7 +573,7 @@
     color: var(--danger-color);
 }
 
-/* Member Form */
+
 
 .member-form-group {
     display: flex;
@@ -617,7 +617,7 @@
     cursor: not-allowed;
 }
 
-/* Form Error */
+
 
 .member-form-error {
     padding: 12px;
@@ -629,7 +629,7 @@
     line-height: 1.5;
 }
 
-/* Modal Footer */
+
 
 .member-modal-footer {
     display: flex;
@@ -649,7 +649,7 @@
     transition: background-color 0.2s ease;
 }
 
-/* Cancel Button */
+
 
 .member-cancel-btn {
     background: var(--bg-primary);
@@ -661,7 +661,7 @@
     background: var(--bg-hover);
 }
 
-/* Save Button */
+
 
 .member-save-btn {
     background: #2563eb;
@@ -673,7 +673,7 @@
     background: #1d4ed8;
 }
 
-/* Common Button and Input Styling */
+
 
 .members-page button,
 .members-page input {
@@ -685,7 +685,7 @@
     cursor: not-allowed;
 }
 
-/* Keyboard Accessibility */
+
 
 .members-page button:focus-visible {
     outline: 2px solid var(--accent-color);
@@ -701,26 +701,26 @@
     --member-warning-color: #fbbf24;
 }
 
-/* Statistics Cards */
+
 
 [data-theme="dark"] .member-stat-card {
     border-color: var(--border-color);
 }
 
-/* Table Header */
+
 
 [data-theme="dark"] .members-table thead {
     background: var(--bg-card);
 }
 
-/* Status Badges */
+
 
 [data-theme="dark"] .member-active-badge,
 [data-theme="dark"] .member-inactive-badge {
     background: transparent;
 }
 
-/* Edit Button */
+
 
 [data-theme="dark"] .member-edit-btn {
     background: transparent;
@@ -733,7 +733,7 @@
     color: var(--accent-color);
 }
 
-/* Deactivate Button */
+
 
 [data-theme="dark"] .member-deactivate-btn {
     background: transparent;
@@ -746,7 +746,7 @@
     color: var(--member-warning-color);
 }
 
-/* Restore Button */
+
 
 [data-theme="dark"] .member-restore-btn {
     background: transparent;
@@ -759,7 +759,7 @@
     color: var(--success-color);
 }
 
-/* Delete Button */
+
 
 [data-theme="dark"] .member-delete-btn {
     background: transparent;
@@ -772,7 +772,7 @@
     color: var(--danger-color);
 }
 
-/* Dark Mode Modal */
+
 
 [data-theme="dark"] .member-modal {
     border: 1px solid var(--border-color);

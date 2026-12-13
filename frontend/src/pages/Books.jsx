@@ -44,7 +44,6 @@ function Books() {
     const [actionError, setActionError] = useState("");
     const [success, setSuccess] = useState("");
 
-    // Fetch all books and active categories
     const fetchData = useCallback(async () => {
 
         try {
@@ -78,7 +77,6 @@ function Books() {
         fetchData();
     }, [fetchData]);
 
-    // Statistics
     const totalBooks = books.length;
 
     const activeBooks = books.filter(
@@ -89,8 +87,6 @@ function Books() {
         (book) => book.deleted === true
     ).length;
 
-    // Include categories belonging to archived books
-    // in the filter, but not in the Add Book form.
     const filterCategories = Array.from(
         new Map([
             ...books
@@ -109,7 +105,6 @@ function Books() {
         ]).values()
     );
 
-    // Search and filtering
     const filteredBooks = books.filter((book) => {
 
         const query = searchTerm.trim().toLowerCase();
@@ -133,7 +128,6 @@ function Books() {
             matchesStatus;
     });
 
-    // Extract backend error messages
     const getErrorMessage = (err, fallback) => {
 
         const responseData = err.response?.data;
@@ -150,7 +144,6 @@ function Books() {
         setActionError("");
     };
 
-    // Open Add Book form
     const handleAddBook = () => {
 
         clearMessages();
@@ -159,7 +152,6 @@ function Books() {
         setShowForm(true);
     };
 
-    // Open Edit Book form
     const handleEditBook = (book) => {
 
         if (processing || book.deleted !== false) return;
@@ -170,14 +162,12 @@ function Books() {
         setShowForm(true);
     };
 
-    // Close form
     const handleCloseForm = () => {
 
         setShowForm(false);
         setEditingBook(null);
     };
 
-    // Create or update book
     const handleSaveBook = async (bookData) => {
 
         clearMessages();
@@ -231,7 +221,6 @@ function Books() {
         await fetchData();
     };
 
-    // Execute archive, restore or delete requests
     const performBookAction = async (
         request,
         successMessage,
@@ -264,7 +253,6 @@ function Books() {
         }
     };
 
-    // Archive book
     const handleArchiveBook = async (book) => {
 
         if (processing || book.deleted !== false) return;
@@ -293,7 +281,6 @@ function Books() {
         );
     };
 
-    // Restore book
     const handleRestoreBook = async (book) => {
 
         if (processing || book.deleted !== true) return;
@@ -311,7 +298,6 @@ function Books() {
         );
     };
 
-    // Permanently delete book
     const handleDeleteBook = async (book) => {
 
         if (processing) return;
@@ -383,7 +369,7 @@ function Books() {
 
             </div>
 
-            {/* Statistics cards */}
+            {}
 
             <div className="books-stats">
 
@@ -431,7 +417,7 @@ function Books() {
 
             </div>
 
-            {/* Success and error messages */}
+            {}
 
             {success && (
                 <div
@@ -451,7 +437,7 @@ function Books() {
                 </div>
             )}
 
-            {/* Search and category filter */}
+            {}
 
             <div className="books-toolbar">
 
@@ -499,7 +485,7 @@ function Books() {
 
             </div>
 
-            {/* Status filters */}
+            {}
 
             <div className="books-status-tabs">
 
@@ -521,7 +507,7 @@ function Books() {
 
             </div>
 
-            {/* Books table */}
+            {}
 
             {loading ? (
 
@@ -559,7 +545,7 @@ function Books() {
 
             )}
 
-            {/* Add and Edit form */}
+            {}
 
             {showForm && (
 

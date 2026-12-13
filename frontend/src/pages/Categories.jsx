@@ -46,7 +46,6 @@ function Categories() {
 
     const busy = saving || processing || loading;
 
-    // Fetch all categories from backend
 
     const fetchCategories = useCallback(async () => {
 
@@ -78,7 +77,6 @@ function Categories() {
     }, [fetchCategories]);
 
 
-    // Category statistics
 
     const totalCategories = categories.length;
 
@@ -91,7 +89,6 @@ function Categories() {
     ).length;
 
 
-    // Search and status filtering
 
     const filteredCategories = categories.filter(category => {
 
@@ -109,7 +106,6 @@ function Categories() {
     });
 
 
-    // Extract backend error
 
     const getErrorMessage = (err, fallback) => {
 
@@ -124,7 +120,6 @@ function Categories() {
     };
 
 
-    // Open Add Category form
 
     const handleAddCategory = () => {
 
@@ -138,7 +133,6 @@ function Categories() {
     };
 
 
-    // Open Edit Category form
 
     const handleEditCategory = (category) => {
 
@@ -152,7 +146,6 @@ function Categories() {
     };
 
 
-    // Close form
 
     const handleCloseForm = () => {
 
@@ -164,7 +157,6 @@ function Categories() {
     };
 
 
-    // Create or update category
 
     const handleSaveCategory = async (e) => {
 
@@ -242,7 +234,6 @@ function Categories() {
     };
 
 
-    // Perform category actions
 
     const handleCategoryAction = async (category, action) => {
 
@@ -317,7 +308,6 @@ function Categories() {
     };
 
 
-    // Statistics cards data
 
     const stats = [
 
@@ -349,7 +339,7 @@ function Categories() {
 
         <div className="categories-page">
 
-            {/* Page Header */}
+            
 
             <div className="categories-header">
 
@@ -379,7 +369,7 @@ function Categories() {
             </div>
 
 
-            {/* Statistics Cards */}
+            
 
             <div className="category-stats">
 
@@ -413,7 +403,7 @@ function Categories() {
             </div>
 
 
-            {/* Success Message */}
+            
 
             {success && (
 
@@ -441,7 +431,7 @@ function Categories() {
             )}
 
 
-            {/* Action Error Message */}
+            
 
             {actionError && (
 
@@ -467,7 +457,7 @@ function Categories() {
             )}
 
 
-            {/* Search and Filters */}
+            
 
             <div className="categories-toolbar">
 
@@ -515,7 +505,7 @@ function Categories() {
             </div>
 
 
-            {/* Categories Table */}
+            
 
             <div className="categories-table-card">
 
@@ -649,7 +639,7 @@ function Categories() {
 
                                                     <>
 
-                                                        {/* Edit */}
+                                                        
 
                                                         <button
                                                             type="button"
@@ -667,7 +657,7 @@ function Categories() {
                                                         </button>
 
 
-                                                        {/* Deactivate */}
+                                                        
 
                                                         <button
                                                             type="button"
@@ -693,7 +683,7 @@ function Categories() {
 
                                                     <>
 
-                                                        {/* Restore */}
+                                                        
 
                                                         <button
                                                             type="button"
@@ -714,7 +704,7 @@ function Categories() {
                                                         </button>
 
 
-                                                        {/* Permanent Delete */}
+                                                        
 
                                                         <button
                                                             type="button"
@@ -757,7 +747,7 @@ function Categories() {
             </div>
 
 
-            {/* Add and Edit Category Modal */}
+            
 
             {showForm && (
 

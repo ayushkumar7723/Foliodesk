@@ -40,7 +40,7 @@
     margin-top: 30px;
 }
 
-/* Refresh Button */
+
 
 .dashboard-refresh-btn {
     display: flex;
@@ -70,7 +70,7 @@
     cursor: not-allowed;
 }
 
-/* Error Message */
+
 
 .dashboard-error {
     padding: 14px 18px;
@@ -82,7 +82,7 @@
     font-size: 14px;
 }
 
-/* Overdue Books Card */
+
 
 .dashboard-overdue {
     display: flex;
@@ -133,7 +133,7 @@
     color: var(--danger-color);
 }
 
-/* Refresh Animation */
+
 
 .dashboard-spinning {
     animation: dashboard-spin 1s linear infinite;
@@ -149,7 +149,7 @@
     }
 }
 
-/* Responsive Design */
+
 
 @media (max-width: 650px) {
 

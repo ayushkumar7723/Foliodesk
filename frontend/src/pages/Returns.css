@@ -16,7 +16,7 @@
     box-sizing: border-box;
 }
 
-/* Page Header */
+
 
 .returns-header {
     display: flex;
@@ -41,7 +41,7 @@
     margin: 0;
 }
 
-/* Refresh Button */
+
 
 .returns-refresh-btn {
     display: flex;
@@ -66,7 +66,7 @@
     border-color: var(--accent-color);
 }
 
-/* Disabled Buttons */
+
 
 .returns-page button:disabled {
     opacity: 0.5;
@@ -78,7 +78,7 @@
     outline-offset: 3px;
 }
 
-/* Statistics Cards */
+
 
 .returns-stats {
     display: grid;
@@ -120,7 +120,7 @@
     margin: 0;
 }
 
-/* Statistics Icons */
+
 
 .returns-stat-icon {
     width: 58px;
@@ -132,28 +132,28 @@
     flex-shrink: 0;
 }
 
-/* Pending Returns */
+
 
 .returns-stat-icon.orange {
     background: var(--returns-warning-bg);
     color: var(--returns-warning-color);
 }
 
-/* Overdue Books */
+
 
 .returns-stat-icon.red {
     background: var(--danger-bg);
     color: var(--danger-color);
 }
 
-/* Returned Books */
+
 
 .returns-stat-icon.green {
     background: var(--success-bg);
     color: var(--success-color);
 }
 
-/* Returns Table Card */
+
 
 .returns-table-card {
     background: var(--bg-card);
@@ -165,7 +165,7 @@
     transition: background-color 0.25s ease;
 }
 
-/* Search and Tabs Toolbar */
+
 
 .returns-toolbar {
     display: flex;
@@ -176,7 +176,7 @@
     margin-bottom: 24px;
 }
 
-/* Search Bar */
+
 
 .returns-search {
     display: flex;
@@ -218,7 +218,7 @@
     color: var(--text-muted);
 }
 
-/* Returns Tabs */
+
 
 .returns-tabs {
     display: flex;
@@ -255,14 +255,14 @@
     color: #ffffff;
 }
 
-/* Table Wrapper */
+
 
 .returns-table-wrapper {
     width: 100%;
     overflow-x: auto;
 }
 
-/* Returns Table */
+
 
 .returns-table {
     width: 100%;
@@ -302,7 +302,7 @@
     background: var(--bg-hover);
 }
 
-/* Book Name and Icon */
+
 
 .returns-book-name {
     display: flex;
@@ -324,7 +324,7 @@
     flex-shrink: 0;
 }
 
-/* Status Badges */
+
 
 .returns-status {
     display: inline-block;
@@ -335,35 +335,35 @@
     white-space: nowrap;
 }
 
-/* Pending Status */
+
 
 .returns-status.pending {
     background: var(--returns-warning-bg);
     color: var(--returns-warning-color);
 }
 
-/* Overdue Status */
+
 
 .returns-status.overdue {
     background: var(--danger-bg);
     color: var(--danger-color);
 }
 
-/* Returned Status */
+
 
 .returns-status.returned {
     background: var(--success-bg);
     color: var(--success-color);
 }
 
-/* Overdue Date */
+
 
 .returns-table td.overdue-date {
     color: var(--danger-color);
     font-weight: 600;
 }
 
-/* Return Book Action Button */
+
 
 .returns-action-btn {
     display: inline-flex;
@@ -391,7 +391,7 @@
     transform: translateY(-2px);
 }
 
-/* Loading and Empty States */
+
 
 .returns-empty {
     text-align: center;
@@ -399,7 +399,7 @@
     color: var(--text-secondary) !important;
 }
 
-/* Table Footer */
+
 
 .returns-table-footer {
     padding-top: 20px;
@@ -407,7 +407,7 @@
     color: var(--text-secondary);
 }
 
-/* Success and Error Notifications */
+
 
 .returns-alert {
     padding: 13px 16px;
@@ -429,7 +429,7 @@
     color: var(--success-color);
 }
 
-/* Modal Overlay */
+
 
 .returns-modal-overlay {
     position: fixed;
@@ -443,7 +443,7 @@
     z-index: 1000;
 }
 
-/* Return Confirmation Modal */
+
 
 .returns-modal {
     width: 100%;
@@ -457,7 +457,7 @@
     box-shadow: 0 20px 50px rgba(15, 23, 42, 0.15);
 }
 
-/* Modal Header */
+
 
 .returns-modal-header {
     display: flex;
@@ -482,7 +482,7 @@
     margin: 0;
 }
 
-/* Close Modal Button */
+
 
 .returns-close-btn {
     background: transparent;
@@ -500,7 +500,7 @@
     color: var(--danger-color);
 }
 
-/* Return Details Section */
+
 
 .returns-details {
     background: var(--bg-primary);
@@ -510,7 +510,7 @@
     margin-bottom: 20px;
 }
 
-/* Individual Detail Rows */
+
 
 .returns-detail-row {
     display: flex;
@@ -539,7 +539,7 @@
     overflow-wrap: anywhere;
 }
 
-/* Information and Warning Boxes */
+
 
 .returns-info,
 .returns-overdue-warning {
@@ -553,14 +553,14 @@
     margin-bottom: 16px;
 }
 
-/* Inventory Information */
+
 
 .returns-info {
     background: var(--success-bg);
     color: var(--success-color);
 }
 
-/* Overdue Warning */
+
 
 .returns-overdue-warning {
     background: var(--danger-bg);
@@ -572,7 +572,7 @@
     flex-shrink: 0;
 }
 
-/* Modal Footer */
+
 
 .returns-modal-footer {
     display: flex;
@@ -582,7 +582,7 @@
     margin-top: 25px;
 }
 
-/* Cancel Button */
+
 
 .returns-cancel-btn {
     padding: 12px 20px;
@@ -601,7 +601,7 @@
     background: var(--bg-hover);
 }
 
-/* Confirm Return Button */
+
 
 .returns-confirm-btn {
     display: flex;
@@ -633,13 +633,13 @@
     --returns-warning-color: #fbbf24;
 }
 
-/* Dark Mode Table Header */
+
 
 [data-theme="dark"] .returns-table th {
     background: var(--bg-card);
 }
 
-/* Dark Mode Status Badges */
+
 
 [data-theme="dark"] .returns-status.pending,
 [data-theme="dark"] .returns-status.overdue,
@@ -647,7 +647,7 @@
     background: transparent;
 }
 
-/* Dark Mode Return Action Button */
+
 
 [data-theme="dark"] .returns-action-btn {
     background: transparent;
@@ -660,7 +660,7 @@
     color: var(--success-color);
 }
 
-/* Dark Mode Refresh Button */
+
 
 [data-theme="dark"] .returns-refresh-btn {
     background: var(--bg-card);
@@ -672,14 +672,14 @@
     background: var(--accent-soft);
 }
 
-/* Dark Mode Modal */
+
 
 [data-theme="dark"] .returns-modal {
     border: 1px solid var(--border-color);
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 
-/* Dark Mode Return Details */
+
 
 [data-theme="dark"] .returns-details {
     background: var(--bg-primary);

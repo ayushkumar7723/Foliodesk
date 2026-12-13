@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
-/* Light Theme */
+
 
 :root {
     color-scheme: light;
@@ -40,7 +40,7 @@
     --modal-overlay: rgba(15, 23, 42, 0.5);
 }
 
-/* Dark Theme */
+
 
 [data-theme="dark"] {
     color-scheme: dark;
@@ -80,7 +80,7 @@
     --modal-overlay: rgba(0, 0, 0, 0.65);
 }
 
-/* Global Reset */
+
 
 * {
     margin: 0;
